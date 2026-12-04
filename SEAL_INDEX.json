@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e427n-byzantine-index-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e427n-byzantine-index-2026-11-27/",
+   "decision_id": "fd_772140c3d39c4e969f4c2412",
+   "ip_flagged": 0,
+   "merkle_root": "ef84ceaff7b0afca58c0e7e6790abd4c9be9ec5b5ba3b1a2259bbeca3463970e",
+   "seal_label": "OMEGA-000000592",
+   "seal_number": 592,
+   "sealed_at": "2026-11-27T16:36:29Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e427n_offline.py: exit 0 \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  }
+ }
+}
